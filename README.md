@@ -26,3 +26,13 @@ sudo tail -f /var/log/changevps.log
 cd changevps
 sudo bash install.sh uninstall
 ```
+
+---
+
+## 另一套方案：Lightsail API 换 IP
+
+使用 lala.gg Lightsail 换 IP API（令牌方式）的独立脚本，见 [`lightsail-api/`](lightsail-api/README.md)。一键安装：
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/SadNoo/changevps/main/lightsail-api/lsip.sh -o lsip.sh && sudo bash lsip.sh
+```
